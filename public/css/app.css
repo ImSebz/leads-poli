@@ -1,0 +1,28 @@
+/* Archivo CSS adicional para el formulario de leads */
+/* Los estilos principales están en el layout app.blade.php */
+
+/* Adicionales si se necesitan */
+.container {
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    transform: scale(1.02);
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        margin: 10px;
+    }
+    
+    .form-control {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
